@@ -1,2 +1,1 @@
-# automations
-No code
+# automation
